@@ -1,0 +1,26 @@
+# Telegram 账号批量添加示例文件
+#
+# 格式: API_ID,API_HASH,PHONE,NAME,PRIORITY,NOTE
+#
+# 说明:
+# - API_ID: 必填，从 https://my.telegram.org/apps 获取
+# - API_HASH: 必填
+# - PHONE: 必填，需要包含国家代码（如 +86）
+# - NAME: 可选，默认为 Account_手机号
+# - PRIORITY: 可选，1-10，默认为 5
+# - NOTE: 可选，备注信息
+# - 以 # 开头的行会被忽略
+
+# 示例（请替换为真实数据）:
+20938621,0ddf3253b1a2b33fb3346a313257026,+18169804797,Account_1,10,主力账号
+28175105,d5f79ee259f1ddeb7277ceb4348d8348,+16069530991,Account_2,8,备用账号
+12345678,abc123def456ghi789jkl012,+8613800138000,Account_3,5,测试账号
+
+# 如果某些字段不需要，可以留空（但逗号必须保留）:
+12345678,abc123def456ghi789jkl012,+8613900139000,,,
+
+# 使用方法:
+# 1. 复制此文件为 accounts.txt
+# 2. 填入真实的账号信息
+# 3. 运行: node scripts/add_account_interactive.js file accounts.txt
+
